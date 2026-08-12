@@ -1,0 +1,23 @@
+﻿@model NewBankMvc.Models.Account
+
+<h2>Create Account</h2>
+
+<form method="post">
+    Account Number:
+    <input asp-for="AccNo"/>
+
+    <br/><br/>
+
+    Name:
+    <input asp-for="Name"/>
+
+    <br/><br/>
+
+    Balance:
+    <input asp-for="Balance"/>
+
+    <br/><br/>
+
+    <button type="submit">save</button>
+
+</form>
